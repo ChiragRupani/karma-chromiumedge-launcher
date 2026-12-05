@@ -31,7 +31,7 @@
     "test": "vitest run",
     "coverage": "vitest run --coverage --silent=passed-only",
     "package": "npm run build & npm pack",
-    "integration-test": "npm run build & karma start integrationTests/karma.conf.js",
+    "integration-test": "tsc & karma start integrationTests/karma.conf.js",
     "lint": "oxlint src --type-aware --type-check"
   },
   "devDependencies": {
@@ -41,8 +41,8 @@
     "karma-mocha": "^2.0.1",
     "mocha": "^12.0.3",
     "oxlint": "^1.96.0",
-    "tsrs": "^7.1.0-beta.tsrs7",
-    "typescript": "^7.0.2",
+    "tsrs": "^7.1.0-beta.tsrs9",
+    "typescript": "^7.1.1-rc",
     "vitest": "^5.1.2"
   },
   "overrides": {

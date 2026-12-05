@@ -12,7 +12,7 @@ pool:
 steps:
   - task: NodeTool@0
     inputs:
-      versionSpec: "25.x"
+      versionSpec: "26.x"
     displayName: "Install Node.js"
 
   - bash: |
@@ -30,7 +30,6 @@ steps:
   - script: |
       npm install --no-progress --loglevel=error --no-fund
       npm run build
-      npm run test
       npm run coverage
       npm run integration-test
     displayName: "npm install, build and test"
