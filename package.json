@@ -40,9 +40,9 @@
     "karma": "^6.4.4",
     "karma-mocha": "^2.0.1",
     "mocha": "^12.0.3",
-    "oxlint": "^1.98.0",
-    "tsrs": "^7.1.0-rc.5",
-    "typescript": "^7.1.1-rc",
+    "oxlint": "^1.99.0",
+    "tsrs": "^7.1.0",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "overrides": {
